@@ -1,0 +1,95 @@
+1. Tell me about your DevOps experience.
+Answer:
+
+I have over 6 years of experience in IT, working as a DevOps Engineer. My key expertise includes AWS, Terraform, Jenkins, Docker, Kubernetes and CI/CD pipelines.
+
+At Capgemini, I work on automating infrastructure using Terraform, managing CI/CD pipelines using Jenkins and AWS CodePipeline, and deploying containerized applications. I also handle AWS monitoring and security using CloudWatch, CloudTrail and GuardDuty.
+
+2. Explain your CI/CD pipeline architecture.
+Answer:
+
+In my project, we use Jenkins and AWS CodePipeline to automate deployments.
+
+The process starts when a developer pushes code to Git. Jenkins triggers the pipeline, downloads dependencies using Maven, performs code quality checks using SonarQube, and stores artifacts in Nexus.
+
+After successful validation, the application is deployed to the respective environment, such as Dev, Test or Production.
+
+3. What is Terraform, and why do you use it?
+Answer:
+
+Terraform is an Infrastructure as Code tool used to provision and manage cloud infrastructure.
+
+I use Terraform to automate AWS resource creation, such as EC2, S3, VPC, RDS and ECS.
+
+I also use reusable modules and workspaces to manage Dev, Test and Production environments consistently.
+
+4. How do you manage Terraform state files?
+Answer:
+
+I use a remote backend, typically an S3 bucket, to store Terraform state files.
+
+I enable state locking using a supported locking mechanism to prevent multiple users from modifying the state simultaneously.
+
+I also enable versioning on S3 for recovery and maintain restricted IAM access.
+
+5. What is the difference between Docker and Kubernetes?
+Answer:
+
+Docker is used to build, package and run applications inside containers.
+
+Kubernetes is a container orchestration platform used to manage containerized applications.
+
+Docker handles containerization, while Kubernetes manages deployment, scaling, networking and self-healing.
+
+6. How do you troubleshoot a Kubernetes pod that is not running?
+Answer:
+
+First, I check the pod status using:
+kubectl get pods
+
+
+Then I describe the pod:
+kubectl describe pod <pod-name>
+
+
+I check the logs:
+kubectl logs <pod-name>
+
+
+Based on the events and logs, I troubleshoot issues such as image pull errors, resource limits, configuration issues or application failures.
+
+7. How do you monitor AWS infrastructure?
+Answer:
+
+I primarily use Amazon CloudWatch for monitoring AWS resources such as EC2, RDS and other services.
+
+I configure metrics, dashboards and alarms to monitor CPU utilization, memory (where configured), disk usage and application health.
+
+I also use LogicMonitor for infrastructure monitoring and alerting.
+
+8. What is the difference between Security Groups and NACLs?
+Answer:
+
+Security Groups work at the instance or network interface level and are stateful.
+
+NACLs work at the subnet level and are stateless.
+
+Security Groups allow traffic rules, whereas NACLs support both allow and deny rules.
+
+9. How do you secure AWS infrastructure?
+Answer:
+
+I follow the principle of least privilege using IAM roles and policies.
+
+I enable CloudTrail for API activity monitoring, GuardDuty for threat detection and AWS Config for compliance monitoring.
+
+I also use Secrets Manager to securely store credentials and manage secret rotation.
+
+10. How do you troubleshoot a failed Jenkins pipeline?
+Answer:
+
+First, I check the Jenkins console output to identify the failed stage.
+
+Then I verify Git connectivity, build dependencies, Maven configuration, credentials and server connectivity.
+
+After identifying the root cause, I fix the issue, rerun the pipeline and verify the deployment.
